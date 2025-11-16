@@ -1,0 +1,45 @@
+README – Authentication System Using PHP Sessions & Cookies
+
+1. How Sessions Were Used
+
+Sessions maintain user authentication across pages. After login, the
+system stores: - User_id - Username
+
+Sessions are checked on protected pages and users without a session are
+redirected to login. Logout clears the session to prevent access via the
+back button.
+
+2. How Cookies Were Used
+
+Cookies implement the “Remember Me” feature. When selected: - A cookie
+named ‘user’ is created. - Stores the username. - Lasts for 30 days.
+
+Cookies help auto-fill or personalize the login page.
+
+3. How Authentication Is Secured
+
+Even using plain text passwords, the system includes security features:
+
+a) Prepared Statements
+
+SQL injection is prevented using prepared statements.
+
+b) Session Regeneration
+
+A new session ID is generated after login to prevent session fixation
+attacks.
+
+c) Redirect Protection
+
+Protected pages validate session data before showing content.
+
+d) Input Sanitization
+
+User input is sanitized to prevent HTML injection.
+
+Summary
+
+-   Sessions track logged-in users.
+-   Cookies support the Remember Me feature.
+-   Security includes SQL protection, session regeneration, and input
+    sanitization.
